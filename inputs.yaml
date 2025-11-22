@@ -1,0 +1,8 @@
+# inputs.yaml
+sites:
+  - name: "Drone Launch Site A"
+    latitude: 52.244963
+    longitude: 0.197079
+  - name: "Drone Launch Site B"
+    latitude: 51.5074
+    longitude: -0.1278
